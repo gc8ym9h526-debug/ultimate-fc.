@@ -1,0 +1,8 @@
+{
+  "name": "Ultimate FC",
+  "short_name": "Ultimate FC",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101525",
+  "theme_color": "#101525"
+}
